@@ -3,8 +3,8 @@
   "schema": 1,
   "name": "poster-art",
   "title": "Poster art",
-  "description": "Four abstract printed pictures for Blender and Cycles, drawn from sums with no image files.",
-  "version": "1.0.1",
+  "description": "Abstract printed pictures for Blender and Cycles, as posters and as square covers, drawn from sums with no image files.",
+  "version": "1.1.0",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/poster-art",
@@ -13,9 +13,13 @@
   "blender": {"tested": "5.3"},
   "interface": {
     "offers": [
+      {"name": "Blocks cover", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
       {"name": "Blocks poster", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
+      {"name": "Hills cover", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
       {"name": "Hills poster", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
+      {"name": "Rings cover", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
       {"name": "Rings poster", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
+      {"name": "Sunset cover", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]},
       {"name": "Sunset poster", "kind": "material", "file": "Poster art.blend", "attributes": ["wear"]}
     ]
   }

@@ -10,13 +10,13 @@ Four abstract printed pictures for Blender and Cycles, drawn from sums with no i
 import bpy
 
 with bpy.data.libraries.load("Poster art.blend", link=True, relative=False) as (src, dst):
-    dst.materials = ['Sunset poster', 'Rings poster', 'Hills poster', 'Blocks poster']
+    dst.materials = ['Sunset poster', 'Rings poster', 'Hills poster', 'Blocks poster', 'Sunset cover', 'Rings cover', 'Hills cover', 'Blocks cover']
 material = dst.materials[0]
 ```
 
 ## What to rely on
 
-- **Materials:** **Sunset poster**, **Rings poster**, **Hills poster**, **Blocks poster**.
+- **Materials:** **Sunset poster**, **Rings poster**, **Hills poster**, **Blocks poster**, **Sunset cover**, **Rings cover**, **Hills cover**, **Blocks cover**.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.
 - **Optional point attributes, 0 to 1:** `wear`.
 

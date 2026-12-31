@@ -1,6 +1,6 @@
 # Poster art
 
-Four abstract printed pictures for Blender and Cycles, drawn from sums with no image files.
+Abstract printed pictures for Blender and Cycles, as posters and as square covers, drawn from sums with no image files.
 
 This repository has materials only, with no models.
 
@@ -22,10 +22,13 @@ This repository has materials only, with no models.
 | **Rings poster** | Circles in two colours |
 | **Hills poster** | Layers of misty hills |
 | **Blocks poster** | Quarter circles on a grid |
+| **Sunset**, **Rings**, **Hills** and **Blocks cover** | The same pictures made square, in richer colours, for discs, booklets and books |
 
 2. Your model needs a UV map called `UVMap`, where 1 unit is 1 metre. These pictures are the exception, as explained below.
 
 **These use the map differently:** it runs from 0 to 1 across the sheet, as on [Poster](https://github.com/StoryUniverseStudio/poster). Set **Shape** to the width divided by the height, or circles look squashed.
+
+![Four CD cases that use the square covers](images/covers.jpg)
 
 ### Optional: wear and dirt
 
@@ -68,5 +71,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.1.0:** added four square covers. The posters are the same
 - **1.0.1:** the script has moved to [Asset authoring](https://github.com/StoryUniverseStudio/asset-authoring). The materials are the same
 - **1.0.0:** first version
